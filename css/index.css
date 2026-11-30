@@ -1,0 +1,97 @@
+/*Variables de color para asignar colores mas rapido*/
+:root{
+    --primario:#B4D7CD;
+    --secundario: #421454;
+    --fondo: #5BC0BE;
+    --texto: #1C2541;
+}
+
+/*Selector universal*/
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "BBH Bogle", sans-serif;
+}
+
+/*Selector de tipo - selecciona las etquetas html*/
+header{
+    display: flex;
+    justify-content: center;
+    color: var(--texto);
+    box-sizing: border-box;
+    box-shadow:0 100px 20px var(--primario)
+
+}
+body{
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+nav{
+    background-color:  #B4D7CD;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--secundario);
+    margin-bottom: 30px;
+}
+
+/*Selector de clase: selecciona elemntos html en grupos*/
+.nav-enlace{
+    color: var(--texto);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 400;
+    padding: 8px 16px;
+    font-size: 20px;
+}
+
+.nav-enlace:hover[
+    color: var(--secundario);
+]
+
+.contenedor-principal{
+    display: flex;
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.parrafo{
+    background-color: var(--primario);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--secundario);
+    main-height: 400px;
+    border-top: 5px solid  #071B2B;
+}
+
+/*Selector de id*/
+#contenedor-aside{
+    background-color: var(--primario);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--secundario);
+    main-height: 400px;
+    border-top: 5px solid #B9E4E8;
+}
+#pie-imagen{
+    color: var(--texto);
+    font-size: 1rem;
+    text-align: center;
+}
+
+footer{
+    margin-top: 40px;
+    padding: 30px;
+    background-color: linear-gradient(180deg, var(--fondo), var(--secundario);
+    color: var(--texto);
+    text-align: center;
+    border-radius: 12px;
+    font-size: 0.9rems;
+    box-shadow: 0 10px var(--texto);
+}
